@@ -1,0 +1,99 @@
+Python_Basics
+
+README.md
+   Below readme covers fundamentals: variables, data types, loops, functions basics
+
+Q1. Variables.py
+Ans :   
+Variables in Python are used to store data values.
+Unlike some programming languages, Python does not require explicit declaration of variable types — the type is determined automatically when a value is assigned.
+
+Q2. Mutable_Immutable.py
+Ans : 
+Mutable is, we can the value in the object 
+eg. list, dictionary, set
+list =[1,2,3,4,5] list[4]=10 
+after mutable : 
+list =[1,2,3,4,10] 
+immutable, we can't change the value once assingned 
+eg, 
+int, float, string, tuple
+w=2, e=4.6, u='suriya'
+
+Q3. Assignment_vs_Comparison.py
+Ans : 
+= (Assignment operator) is assinging the value 
+eg. a=10, we assign value 10 in the variable a 
+== (Comparison operator) is for comparison 
+if(i==0) print('suriya') print suriya when i value equal to 0
+
+Q4. Data_Types.py
+Ans :
+Date types in python : 
+Simple data types : 
+1. int, 2.float, 3. bolean, 4.string = all are immutable (can't change the value) 
+Complex data types : 
+1. list, 2. tuple, 3. dictionary, 4. set = all are mutable except tuple (value can be change)
+
+Q5. Division_Operators.py
+Ans : x=10 
+y=3 a=x//y b=x/y c=x%y 
+print(a, b, c) 
+print(type(a), type(b), type(c)) 
+
+Output : 
+3 3.3333333333333335 1 
+<class 'int'> <class 'float'> <class 'int'>
+
+Q6. Indentation.py
+Ans : 
+Indentation is space to specify the iteration under the loop 
+eg : 
+for i in range(10): 
+print('suriya')
+
+Q7. Type_Casting.py
+Ans : 
+# Original variables
+w = 20         # int
+r = '20'       # str
+print("Before type casting:", type(w), type(r))
+# Type casting
+w_str = str(w)       # int → str
+r_int = int(r)       # str → int
+print("After type casting:", type(w_str), type(r_int))
+
+Q8. Input_Print.py
+Ans : 
+Input basically get input as string when we don't specify, unless we mention as req data type : 
+print is used the print the value between the () quotes : 
+eg : y=input() print(y, type(y)) y=int(input()) print(y, type(y)) 
+output : 5 5 <class 'str'> 7 7 <class 'int'>
+
+Q9. Statement_vs_Expression.py
+Ans : 
+Statement is every instruction in the code that executes in the program
+expression is combination of value, variable & operators
+Every expression can be part of a statement, but not every statement is an expression.
+
+r=9
+print(r)
+
+q=3 
+y=7
+t=q+y
+print(t)
+
+print("hi" + 'friend')
+
+Output : 
+9
+10
+hi friend
+
+Q10. Comments.py
+Ans : 
+Comments can be used the understand the code & can be mention as below :
+Single line comment #
+Multi line comment ''' ''' or """ """ 
+eg : ''' suriya is looking for a FMS engineer role he is studing hard to crack the interview he completed c, c++, pyhton '''
